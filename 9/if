@@ -16,10 +16,12 @@ print(result)
   </code></pre>
 
       <h2>Часть 2 — <code>if</code> как планировщик следующей команды (условный блок)</h2>
-
+  <pre><code>
 x = int(input())
 return = 1 if x > 5 else 4
 print(result)
+  </code></pre>
+  <pre><code>
 def d(n):
     if n == 0:
         return 0
@@ -28,6 +30,7 @@ def d(n):
     else:
         return d(n) + n
 print(d(7))
+  </code></pre>
       <pre><code>if a == 7:
     return 7
 else:
