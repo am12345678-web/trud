@@ -24,3 +24,21 @@
   </table>
   </body>
 </html>
+
+mx = mn = None
+while True:
+    x = int(input())
+    if x == 0:
+        break-
+    if abs(x) % 10 == 1:
+        if mx is None:
+            mx = mn = x
+        else:
+            mx = max(mx, x)
+            mn = min(mn, x)
+if mx is None:
+    print(0)
+elif mx == mn:
+    print(mx)
+else:
+    print(mx + mn)
